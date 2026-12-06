@@ -12,17 +12,18 @@ Live telemetry has been confirmed with **ASK-NCM1100**, firmware **3.6.0.5**, on
 
 ## Install with HACS
 
-1. Open **HACS**, then its menu and **Custom repositories**.
-2. Add `https://github.com/BluThunder2k/ha-verizon-5g` with type **Integration**.
-3. Find **Verizon 5G Gateway**, download it, and restart **Home Assistant Core**.
-4. Go to **Settings → Devices & services → Add integration → Verizon 5G Gateway**.
-5. Enter your gateway management host, admin password, and preferred polling interval (default 60 seconds).
+1. Open **HACS** and search for **Verizon 5G Gateway**.
+2. Select the integration, choose **Download**, and restart **Home Assistant Core**.
+3. Go to **Settings → Devices & services → Add integration → Verizon 5G Gateway**.
+4. Enter your gateway management host, admin password, and preferred polling interval (default 60 seconds).
 
-This project is prepared for installation as a HACS custom repository. It is not included in HACS's default catalog.
+### Custom repository fallback
+
+If **Verizon 5G Gateway** does not appear in search, open the HACS menu and select **Custom repositories**. Add `https://github.com/BluThunder2k/ha-verizon-5g` with type **Integration**, then follow the install steps above.
 
 ### Existing manual installations
 
-Back up your Home Assistant configuration, add this repository to HACS, and download it. HACS manages the same `custom_components/verizon_5g` directory. Restart Home Assistant; keep the existing integration entry. The integration domain and entity unique IDs are unchanged, so there is no need to delete or re-add the device.
+Back up your Home Assistant configuration, then find and download **Verizon 5G Gateway** in HACS. HACS manages the same `custom_components/verizon_5g` directory. Restart Home Assistant and keep the existing integration entry. The integration domain and entity unique IDs stay the same.
 
 ## Manual installation
 
